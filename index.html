@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AcolhementePC — app para Windows</title>
+<meta name="description" content="AcolhementePC: app para Windows que otimiza o computador, grava e transcreve reuniões, faz ditado por voz e guarda o histórico da área de transferência.">
+<link rel="icon" href="logo.png">
+<style>
+  :root { --navy:#0B2236; --orange:#E8762B; --bg:#F3F5F7; --text:#1D2B3A; --sub:#5B6B7C; --border:#E2EAF1; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI", system-ui, -apple-system, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  header { background:var(--navy); color:#fff; }
+  .wrap { max-width:820px; margin:0 auto; padding:0 24px; }
+  .top { display:flex; align-items:center; gap:14px; padding:22px 0; }
+  .tile { width:52px; height:52px; background:#fff; border-radius:13px; display:grid; place-items:center; }
+  .tile img { width:42px; height:42px; }
+  .brand { font-size:24px; font-weight:600; }
+  .brand b { color:var(--orange); font-weight:600; }
+  .hero { padding:28px 0 44px; }
+  .hero h1 { margin:0 0 10px; font-size:30px; line-height:1.25; }
+  .hero p { margin:0; color:#C9D6E2; max-width:620px; }
+  main { padding:36px 0 56px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px; }
+  .card { background:#fff; border:1px solid var(--border); border-radius:12px; padding:18px 20px; }
+  .card h2 { margin:0 0 6px; font-size:16px; color:var(--navy); }
+  .card p { margin:0; font-size:14px; color:var(--sub); }
+  .note { margin-top:26px; background:#fff; border:1px solid var(--border); border-left:4px solid var(--orange); border-radius:12px; padding:16px 20px; font-size:14px; color:var(--sub); }
+  footer { border-top:1px solid var(--border); padding:20px 0 34px; font-size:13px; color:var(--sub); }
+  a { color:#D9661C; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <div class="tile"><img src="logo.png" alt="Logo"></div>
+      <div class="brand">Acolhemente<b>PC</b></div>
+    </div>
+    <div class="hero">
+      <h1>Um app pequeno para o dia a dia no Windows</h1>
+      <p>Fica perto do relógio, deixa o computador mais leve e ajuda a registrar reuniões, ditar textos e não perder o que você copiou.</p>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <div class="grid">
+      <div class="card"><h2>Otimização</h2><p>Libera memória RAM, limpa arquivos temporários e ajusta o modo de energia.</p></div>
+      <div class="card"><h2>Reuniões</h2><p>Grava o áudio do computador (ou do microfone), mostra a transcrição e gera um resumo quando você pedir.</p></div>
+      <div class="card"><h2>Google Docs</h2><p>Se você conectar sua conta, envia a transcrição e o resumo para um documento no seu Google Drive, só quando você clicar.</p></div>
+      <div class="card"><h2>Ditado por voz</h2><p>Fale e o texto aparece na caixa de texto em que você estiver.</p></div>
+      <div class="card"><h2>Área de transferência</h2><p>Guarda o histórico do Ctrl+C e salva as capturas de tela (Win+Shift+S).</p></div>
+    </div>
+    <div class="note">Seus dados ficam no seu computador. Veja como o app usa a sua conta do Google na <a href="privacidade/">Política de Privacidade</a>.</div>
+  </div>
+</main>
+<footer>
+  <div class="wrap">AcolhementePC · contato: <a href="mailto:moreirajair111@gmail.com">moreirajair111@gmail.com</a> · <a href="privacidade/">Política de Privacidade</a></div>
+</footer>
+</body>
+</html>

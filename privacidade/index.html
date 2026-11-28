@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — AcolhementePC</title>
+<link rel="icon" href="../logo.png">
+<style>
+  :root { --navy:#0B2236; --orange:#E8762B; --bg:#F3F5F7; --text:#1D2B3A; --sub:#5B6B7C; --border:#E2EAF1; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI", system-ui, -apple-system, sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+  header { background:var(--navy); color:#fff; }
+  .wrap { max-width:780px; margin:0 auto; padding:0 24px; }
+  .top { display:flex; align-items:center; gap:14px; padding:22px 0; }
+  .tile { width:46px; height:46px; background:#fff; border-radius:12px; display:grid; place-items:center; }
+  .tile img { width:37px; height:37px; }
+  .brand { font-size:21px; font-weight:600; color:#fff; text-decoration:none; }
+  .brand b { color:var(--orange); font-weight:600; }
+  main { padding:34px 0 50px; }
+  article { background:#fff; border:1px solid var(--border); border-radius:12px; padding:28px 32px; }
+  h1 { margin:0 0 4px; font-size:26px; color:var(--navy); }
+  .date { margin:0 0 22px; color:var(--sub); font-size:14px; }
+  h2 { margin:26px 0 8px; font-size:17px; color:var(--navy); }
+  p, li { font-size:15px; }
+  ul { padding-left:22px; }
+  code { background:#F3F5F7; padding:1px 5px; border-radius:4px; font-size:13px; }
+  footer { padding:0 0 34px; font-size:13px; color:var(--sub); }
+  a { color:#D9661C; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <div class="tile"><img src="../logo.png" alt="Logo"></div>
+      <a class="brand" href="../">Acolhemente<b>PC</b></a>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <article>
+      <h1>Política de Privacidade</h1>
+      <p class="date">Última atualização: 27 de novembro de 2026</p>
+
+      <p>O AcolhementePC é um aplicativo para Windows que roda no seu computador. Esta página explica quais dados ele usa, para quê e onde eles ficam.</p>
+
+      <h2>O que fica no seu computador</h2>
+      <p>Gravações, transcrições, resumos, notas de ditado, o histórico da área de transferência, as capturas de tela e as configurações ficam salvos apenas no seu computador. Não existe um servidor do AcolhementePC, e o desenvolvedor não recebe nenhum desses dados.</p>
+
+      <h2>Conta do Google (opcional)</h2>
+      <p>Se você escolher <strong>Conectar ao Google Drive</strong>, o app pede apenas estas permissões:</p>
+      <ul>
+        <li><code>email</code> e <code>openid</code>: para mostrar no app qual conta está conectada;</li>
+        <li><code>drive.file</code>: para criar uma pasta e documentos no seu Google Drive e editar <em>somente</em> os arquivos que o próprio app criou. O app não consegue ver, ler nem apagar os outros arquivos do seu Drive.</li>
+      </ul>
+      <p>O app só cria um documento quando você clica em <strong>Enviar ao Docs</strong>. O documento contém a transcrição e o resumo daquela reunião e fica na sua própria conta.</p>
+      <p>A autorização do Google é guardada no seu computador, protegida pela criptografia do Windows. Você pode desconectar a qualquer momento em Configurações › Google Drive, ou remover o acesso em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Os documentos já criados continuam no seu Drive, sob seu controle.</p>
+      <p>O uso das informações recebidas das APIs do Google segue a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de dados do usuário dos serviços de API do Google</a>, incluindo os requisitos de Uso Limitado. Os dados do Google não são vendidos, não são usados para publicidade e não são compartilhados com terceiros.</p>
+
+      <h2>Transcrição e resumo</h2>
+      <p>Para transcrever a fala e gerar resumos, o áudio e o texto são enviados para os serviços de IA da NVIDIA (<a href="https://build.nvidia.com">build.nvidia.com</a>), apenas no momento em que a transcrição, o ditado ou o resumo são feitos. Esse envio é regido pelos termos e pela política de privacidade da NVIDIA.</p>
+
+      <h2>O que o app não faz</h2>
+      <ul>
+        <li>Não coleta dados de uso nem estatísticas;</li>
+        <li>Não mostra anúncios;</li>
+        <li>Não envia nada para o desenvolvedor.</li>
+      </ul>
+
+      <h2>Apagar seus dados</h2>
+      <p>Você pode excluir gravações, notas e itens do histórico dentro do app. Ao desinstalar, basta apagar a pasta <code>%LOCALAPPDATA%\AcolhementePC</code> para remover todos os dados locais.</p>
+
+      <h2>Contato</h2>
+      <p>Dúvidas sobre esta política: <a href="mailto:moreirajair111@gmail.com">moreirajair111@gmail.com</a>.</p>
+    </article>
+  </div>
+</main>
+<footer><div class="wrap"><a href="../">Voltar para a página inicial</a></div></footer>
+</body>
+</html>
